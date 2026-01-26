@@ -1,0 +1,30 @@
+# Jwt detials# Database connection URL
+DATABASE_URL="postgresql://postgres:andslite@localhost:27018/rbac?schema=public"
+
+# Server port
+PORT=3000
+
+
+#super admin details
+ADMIN_EMAIL=
+ADMIN_PASSWORD=
+
+
+# Jwt detials
+ACCESS_SECRET="secretAccess"
+REFRESH_SECRET="secretRefresh"
+
+ACCESS_TOKEN_EXPIRY_IN_MINUTE="15"
+REFRESH_TOKEN_EXPIRY_IN_DAYS="7"
+
+TEMP_TOKEN_SECRET=
+TEMP_TOKEN_EXPIRY=
+
+
+
+
+# Bcrypt salt rounds
+SALT_ROUNDS=
+ACCESS_TOKEN_SECRET
+REFRESH_TOKEN_SECRET
+
